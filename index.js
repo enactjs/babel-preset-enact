@@ -61,8 +61,7 @@ module.exports = function (api) {
 						'web.url',
 						'web.url.to-json',
 						'web.url-search-params'
-					],
-					version: '3.19'
+					]
 				}
 			],
 			// Stage 0
