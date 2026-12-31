@@ -1,3 +1,7 @@
+## 1.0.2 (December 31, 2026)
+
+* Updated dependencies.
+
 ## 1.0.1 (November 9, 2026)
 
 * Republished 1.0.0 with corrected package contents. No functional changes.
